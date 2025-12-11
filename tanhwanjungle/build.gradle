@@ -32,6 +32,7 @@ dependencies {
     // flyway
     implementation 'org.flywaydb:flyway-core:10.13.0'
     implementation 'org.flywaydb:flyway-mysql:10.13.0'
+    implementation 'io.minio:minio:8.6.4'
 }
 
 test {

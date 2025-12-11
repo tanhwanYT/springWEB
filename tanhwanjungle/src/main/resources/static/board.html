@@ -141,7 +141,7 @@
       try {
         const res = await fetch(API_PREFIX + '/posts', { method:'GET', credentials: 'same-origin' });
         if (!res.ok) {
-          postsEl.innerHTML = '<div class="small" style="padding:12px;color:#b3202e">게시글을 불러오지 못했습니다.</div>';
+          postsEl.innerHTML = '<div class="small" style="padding:12px;color:#b3202e">농심 레드포스가 연패중입니다.</div>';
           return;
         }
         const data = await res.json(); // 서버는 [{id,title,body,author,created_at,images[],like_count}, ...]
